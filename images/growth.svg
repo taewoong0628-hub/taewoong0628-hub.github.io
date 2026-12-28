@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+<defs>
+<pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V5" stroke="#182932" opacity=".22"/></pattern>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f3dfb6"/><stop offset="1" stop-color="#829bad"/></linearGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0H800V400H0Z"/>
+<circle fill="#c24429" cx="550" cy="140" r="90"/>
+<path fill="#f6e9d0" d="M0 116L152 85L310 112L0 129ZM591 171L723 133L800 149V162Z"/>
+<path fill="#456367" d="M0 140L415 305L800 174V400H0Z"/>
+<path fill="#17343c" d="M0 257L370 330L800 224V400H0Z"/>
+<g transform="translate(400 178)" fill="#f6e4be" stroke="#172f36" stroke-width="8" stroke-linejoin="round"><rect x="-140" y="63" width="46" height="78"/><rect x="-82" y="31" width="46" height="110"/><rect x="-24" y="-1" width="46" height="142"/><rect x="34" y="-33" width="46" height="174"/><rect x="92" y="-65" width="46" height="206"/><path fill="none" stroke="#ac3024" stroke-width="15" d="M-161 36L-54-41L6-16L136-114M78-114H136V-55"/></g>
+<path fill="url(#h)" d="M0 0H800V400H0Z"/>
+</svg>
