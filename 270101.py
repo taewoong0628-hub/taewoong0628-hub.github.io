@@ -61,6 +61,45 @@
 # print(ob)
 # print(oc)
 
-a="Hello Pyton Progarmming...!"
-a.upper()
-print(a.upper())
+# a="Hello Pyton Progarmming...!"
+# a.upper()
+# print(a.upper())
+# b="Hello Pyton Programming"
+# print(b.lower())
+
+# input_a="""안녕하세요""" 
+# print(input_a)
+
+# print("TrainA10".isalnum())
+# print("10".isdigit())
+
+# output_a="안녕안녕하세요".find("안녕")
+# print(output_a)
+
+# output_b="안녕안녕하세요".rfind("안녕")
+# print(output_b)
+
+# print("안녕" in "안녕하세요")
+# print("잘자" in "안녕하세요")
+
+# a="10 20 30 40 50".split("")
+# print(a)
+
+# aaa="3+4="+str(3+4) 
+# print(aaa)
+
+# bbb="3+4= {}".format(3+4)
+# print(bbb)
+
+# aaa="{}".format(10)
+# print(aaa)
+# bbb=f'{10}'
+# print(bbb)
+
+# aaa=f"3+4={3+4}"
+# print(aaa)
+# bbb=f"1+2={1+2}"
+# 2+3={2+3},
+# 3+4={3+4}"
+# print(bbb)
+
